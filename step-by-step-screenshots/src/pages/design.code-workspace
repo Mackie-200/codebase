@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../../Javascriept"
+		},
+		{
+			"name": "step-by-step-screenshots",
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Javascriept"
+	}
+}
